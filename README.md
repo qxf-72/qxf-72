@@ -28,10 +28,10 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://go-skill-icons.vercel.app/api/icons?i=cpp%2Clua%2Ccmake%2Clinux%2Credis%2Cmongodb%2Cmysql%2Cdocker%2Cgit&theme=dark&perline=9"
+      srcset="https://skillicons.dev/icons?i=cpp,lua,cmake,linux,redis,mongodb,mysql,docker,git&theme=dark&perline=9"
     />
     <img
-      src="https://go-skill-icons.vercel.app/api/icons?i=cpp%2Clua%2Ccmake%2Clinux%2Credis%2Cmongodb%2Cmysql%2Cdocker%2Cgit&theme=light&perline=9"
+      src="https://skillicons.dev/icons?i=cpp,lua,cmake,linux,redis,mongodb,mysql,docker,git&theme=light&perline=9"
       height="42"
       alt="C++, Lua, CMake, Linux, Redis, MongoDB, MySQL, Docker, and Git"
     />
